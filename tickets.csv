@@ -1,0 +1,5 @@
+text,category,priority
+"Payment not processed",Billing,High
+"Unable to login",Account,Medium
+"App is crashing",Technical,High
+"Great service",Feedback,Low
